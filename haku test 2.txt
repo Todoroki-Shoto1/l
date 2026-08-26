@@ -1,0 +1,33 @@
+/**
+* @name LT Haku
+* @author Haku 
+* @version 1.1.X
+* @description A theme with kasane teto from vocaloid  (vocaloid)
+* @source https://imgur.com/a/HOR8nY1
+*/
+
+@import url(https://imgur.com/a/HOR8nY1');
+
+:root{
+     --background: url(https://possiblecontent.acyborgreality.com/156/2145956.jpg');
+     -- activetext-colour: light blue;
+
+     --primary1-colour: red;
+     --primary2-colour: rgba(255,0,0,0.5);
+     --primary3-colour: rgba(100,0,0,0.6);
+     --primary4-colour: rgba(100,0,0,0.4);
+ 
+     --secondary1-colour: rgba(50,50,50,0.3);
+     --secondary2-colour: rgba(100,100,100,0.5);
+     --secondary3-colour: rgba(0,0,0,0.6);
+     --secondary4-colour: rgba(0,0,0,0.3);
+
+}
+
+/*
+Theme Owned and made by LTHaku
+
+Background img: https://i.imgur.com/BLtfITh.jpeg
+
+The items above are not officially owned, all artwork made by directed owner and company
+*/
